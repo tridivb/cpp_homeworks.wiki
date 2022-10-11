@@ -1,7 +1,7 @@
 ```
 Author: tridivb
 Branch: fortune_teller
-Commit: 78912f209f12ea5f7eb54fd3f1dfd8fb1d28ae3e
+Commit: 400afd19e5282be69181380ff308f1e7b940eda4
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,15 +25,16 @@ Commit: 78912f209f12ea5f7eb54fd3f1dfd8fb1d28ae3e
 
 +++ Expected output
 
-@@ -1,2 +1,9 @@
+@@ -1,6 +1,9 @@
 
  Welcome to the fortune teller program!
--Please enter your name: Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'): Please enter an adjective: Please enter another adjective: You, clever STL guru that finds errors quicker than the compiler
-+Please enter your name:
+ Please enter your name:
+-Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
 +Please enter the time of year when you were born:
 +(pick from 'spring', 'summer', 'autumn', 'winter')
-+Please enter an adjective:
-+Please enter another adjective:
+ Please enter an adjective:
+ Please enter another adjective:
+-You, clever STL guru that eats UB for breakfast
 +
 +Here is your description:
 +You, the clever STL guru that eats UB for breakfast
@@ -43,7 +44,11 @@ Commit: 78912f209f12ea5f7eb54fd3f1dfd8fb1d28ae3e
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-Please enter your name: Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'): Please enter an adjective: Please enter another adjective: You, clever STL guru that finds errors quicker than the compiler
+Please enter your name:
+Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
+Please enter an adjective:
+Please enter another adjective:
+You, clever STL guru that eats UB for breakfast
 
 ```
 
@@ -64,15 +69,16 @@ Please enter your name: Please enter the time of the year when you were born (pi
 
 +++ Expected output
 
-@@ -1,2 +1,9 @@
+@@ -1,6 +1,9 @@
 
  Welcome to the fortune teller program!
--Please enter your name: Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'): Please enter an adjective: Please enter another adjective: I, clever coding beast that finds errors quicker than the compiler
-+Please enter your name:
+ Please enter your name:
+-Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
 +Please enter the time of year when you were born:
 +(pick from 'spring', 'summer', 'autumn', 'winter')
-+Please enter an adjective:
-+Please enter another adjective:
+ Please enter an adjective:
+ Please enter another adjective:
+-I, clever coding beast that finds errors quicker than the compiler
 +
 +Here is your description:
 +I, the clever coding beast that finds errors quicker than the compiler
@@ -82,7 +88,11 @@ Please enter your name: Please enter the time of the year when you were born (pi
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-Please enter your name: Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'): Please enter an adjective: Please enter another adjective: I, clever coding beast that finds errors quicker than the compiler
+Please enter your name:
+Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
+Please enter an adjective:
+Please enter another adjective:
+I, clever coding beast that finds errors quicker than the compiler
 
 ```
 
