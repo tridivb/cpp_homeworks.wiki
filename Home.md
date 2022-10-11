@@ -1,7 +1,7 @@
 ```
 Author: tridivb
 Branch: fortune_teller
-Commit: 400afd19e5282be69181380ff308f1e7b940eda4
+Commit: d4122a77c29fdaa9148f1e33f0dbde9483f4c0c1
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,19 +25,18 @@ Commit: 400afd19e5282be69181380ff308f1e7b940eda4
 
 +++ Expected output
 
-@@ -1,6 +1,9 @@
+@@ -1,7 +1,9 @@
 
  Welcome to the fortune teller program!
  Please enter your name:
--Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
+-Please enter the time of the year when you were born:
 +Please enter the time of year when you were born:
-+(pick from 'spring', 'summer', 'autumn', 'winter')
+ (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
--You, clever STL guru that eats UB for breakfast
 +
 +Here is your description:
-+You, the clever STL guru that eats UB for breakfast
+ You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -45,10 +44,11 @@ Commit: 400afd19e5282be69181380ff308f1e7b940eda4
 ```
 Welcome to the fortune teller program!
 Please enter your name:
-Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
+Please enter the time of the year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, clever STL guru that eats UB for breakfast
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -69,19 +69,18 @@ You, clever STL guru that eats UB for breakfast
 
 +++ Expected output
 
-@@ -1,6 +1,9 @@
+@@ -1,7 +1,9 @@
 
  Welcome to the fortune teller program!
  Please enter your name:
--Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
+-Please enter the time of the year when you were born:
 +Please enter the time of year when you were born:
-+(pick from 'spring', 'summer', 'autumn', 'winter')
+ (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
--I, clever coding beast that finds errors quicker than the compiler
 +
 +Here is your description:
-+I, the clever coding beast that finds errors quicker than the compiler
+ I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
@@ -89,10 +88,11 @@ You, clever STL guru that eats UB for breakfast
 ```
 Welcome to the fortune teller program!
 Please enter your name:
-Please enter the time of the year when you were born (pick from 'spring', 'summer', 'autumn', 'winter'):
+Please enter the time of the year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, clever coding beast that finds errors quicker than the compiler
+I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
