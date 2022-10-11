@@ -1,7 +1,7 @@
 ```
 Author: tridivb
 Branch: fortune_teller
-Commit: d4122a77c29fdaa9148f1e33f0dbde9483f4c0c1
+Commit: 75d94cfb1fcb2909d44160e4c368da86b7b51326
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,12 +25,8 @@ Commit: d4122a77c29fdaa9148f1e33f0dbde9483f4c0c1
 
 +++ Expected output
 
-@@ -1,7 +1,9 @@
+@@ -4,4 +4,6 @@
 
- Welcome to the fortune teller program!
- Please enter your name:
--Please enter the time of the year when you were born:
-+Please enter the time of year when you were born:
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
@@ -44,7 +40,7 @@ Commit: d4122a77c29fdaa9148f1e33f0dbde9483f4c0c1
 ```
 Welcome to the fortune teller program!
 Please enter your name:
-Please enter the time of the year when you were born:
+Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
@@ -69,12 +65,8 @@ You, the clever STL guru that eats UB for breakfast
 
 +++ Expected output
 
-@@ -1,7 +1,9 @@
+@@ -4,4 +4,6 @@
 
- Welcome to the fortune teller program!
- Please enter your name:
--Please enter the time of the year when you were born:
-+Please enter the time of year when you were born:
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
@@ -88,7 +80,7 @@ You, the clever STL guru that eats UB for breakfast
 ```
 Welcome to the fortune teller program!
 Please enter your name:
-Please enter the time of the year when you were born:
+Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
