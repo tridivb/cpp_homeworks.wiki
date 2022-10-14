@@ -1,7 +1,7 @@
 ```
 Author: tridivb
 Branch: guessing_game
-Commit: e8dd9f1b354c26dc76b975bb5a17cf6327481622
+Commit: 854005822f7bfbc5dd62aaeb8603cdd0f179f685
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -28,13 +28,12 @@ Commit: e8dd9f1b354c26dc76b975bb5a17cf6327481622
 
 +++ Expected output
 
-@@ -3,5 +3,4 @@
+@@ -3,4 +3,4 @@
 
  Please provide the smallest number: 
  Please provide the largest number: 
  I've generated a number. Try to guess it!
 -Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
--1
 +Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
 
 ```
@@ -47,7 +46,6 @@ Please provide the smallest number:
 Please provide the largest number: 
 I've generated a number. Try to guess it!
 Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
-1
 
 ```
 
@@ -68,7 +66,7 @@ Please provide the next guess:You've done it! You guessed the number 1 in 1 gues
 
 +++ Expected output
 
-@@ -3,7 +3,6 @@
+@@ -3,6 +3,6 @@
 
  Please provide the smallest number: 
  Please provide the largest number: 
@@ -76,7 +74,6 @@ Please provide the next guess:You've done it! You guessed the number 1 in 1 gues
 -Please provide the next guess:Your number is too small. Try again!
 -Please provide the next guess:Your number is too big. Try again!
 -Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
--1
 +Please provide the next guess: Your number is too small. Try again!
 +Please provide the next guess: Your number is too big. Try again!
 +Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
@@ -93,7 +90,6 @@ I've generated a number. Try to guess it!
 Please provide the next guess:Your number is too small. Try again!
 Please provide the next guess:Your number is too big. Try again!
 Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
-1
 
 ```
 
