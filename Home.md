@@ -1,7 +1,7 @@
 ```
 Author: tridivb
 Branch: guessing_game
-Commit: 854005822f7bfbc5dd62aaeb8603cdd0f179f685
+Commit: 975c515b213cc29c68eef7176375457b076ef4af
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -12,48 +12,10 @@ Commit: 854005822f7bfbc5dd62aaeb8603cdd0f179f685
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build succeeded | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ❌ |
 
 # Encountered errors
-
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
-
-
-**`Status code`** 13
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -3,4 +3,4 @@
-
- Please provide the smallest number: 
- Please provide the largest number: 
- I've generated a number. Try to guess it!
--Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
-+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
-
-```
-
-**`stdout`**
-```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
-
-```
-
-
---------
-
-</details>
-
 
 <details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
 
@@ -73,10 +35,9 @@ Please provide the next guess:You've done it! You guessed the number 1 in 1 gues
  I've generated a number. Try to guess it!
 -Please provide the next guess:Your number is too small. Try again!
 -Please provide the next guess:Your number is too big. Try again!
--Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
 +Please provide the next guess: Your number is too small. Try again!
 +Please provide the next guess: Your number is too big. Try again!
-+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
+ Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
@@ -89,7 +50,7 @@ Please provide the largest number:
 I've generated a number. Try to guess it!
 Please provide the next guess:Your number is too small. Try again!
 Please provide the next guess:Your number is too big. Try again!
-Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
