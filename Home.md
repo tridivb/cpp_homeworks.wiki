@@ -1,7 +1,7 @@
 ```
 Author: tridivb
 Branch: guessing_game
-Commit: f4f42f725bffe08bc97ca38a4179addf61e14921
+Commit: e8dd9f1b354c26dc76b975bb5a17cf6327481622
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -28,17 +28,12 @@ Commit: f4f42f725bffe08bc97ca38a4179addf61e14921
 
 +++ Expected output
 
-@@ -1,8 +1,6 @@
+@@ -3,5 +3,4 @@
 
- Welcome to the GUESSING GAME!
- I will generate a number and you will guess it!
--Please provide the smallest number:
--Please provide the largest number:
-+Please provide the smallest number: 
-+Please provide the largest number: 
+ Please provide the smallest number: 
+ Please provide the largest number: 
  I've generated a number. Try to guess it!
--Please provide the next guess:
--You've done it! You guessed the number 1 in 1 guesses!
+-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
 -1
 +Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
 
@@ -48,11 +43,10 @@ Commit: f4f42f725bffe08bc97ca38a4179addf61e14921
 ```
 Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
-Please provide the smallest number:
-Please provide the largest number:
+Please provide the smallest number: 
+Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess:
-You've done it! You guessed the number 1 in 1 guesses!
+Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
 1
 
 ```
@@ -74,21 +68,14 @@ You've done it! You guessed the number 1 in 1 guesses!
 
 +++ Expected output
 
-@@ -1,12 +1,8 @@
+@@ -3,7 +3,6 @@
 
- Welcome to the GUESSING GAME!
- I will generate a number and you will guess it!
--Please provide the smallest number:
--Please provide the largest number:
-+Please provide the smallest number: 
-+Please provide the largest number: 
+ Please provide the smallest number: 
+ Please provide the largest number: 
  I've generated a number. Try to guess it!
--Please provide the next guess:
--Your number is too small. Try again!
--Please provide the next guess:
--Your number is too big. Try again!
--Please provide the next guess:
--You've done it! You guessed the number 1 in 3 guesses!
+-Please provide the next guess:Your number is too small. Try again!
+-Please provide the next guess:Your number is too big. Try again!
+-Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
 -1
 +Please provide the next guess: Your number is too small. Try again!
 +Please provide the next guess: Your number is too big. Try again!
@@ -100,15 +87,12 @@ You've done it! You guessed the number 1 in 1 guesses!
 ```
 Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
-Please provide the smallest number:
-Please provide the largest number:
+Please provide the smallest number: 
+Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess:
-Your number is too small. Try again!
-Please provide the next guess:
-Your number is too big. Try again!
-Please provide the next guess:
-You've done it! You guessed the number 1 in 3 guesses!
+Please provide the next guess:Your number is too small. Try again!
+Please provide the next guess:Your number is too big. Try again!
+Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
 1
 
 ```
